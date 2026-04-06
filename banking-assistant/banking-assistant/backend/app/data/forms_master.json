@@ -1,0 +1,924 @@
+{
+  "savings_account": {
+    "keywords": [
+      "savings account form",
+      "saving account form",
+      "account opening form",
+      "savings form",
+      "சேமிப்பு கணக்கு",
+      "சேமிப்பு கணக்கு படிவம்",
+      "சேவிங்ஸ் அக்கவுண்ட்",
+      "அக்கவுண்ட் ஓபன்",
+      "ஃபார்ம் எப்படி"
+    ],
+    "guide_en": [
+      "Write today's date in the top right corner in DD/MM/YYYY format.",
+      "Write the branch name where you are submitting the form.",
+      "Fill your Full Name exactly as per Aadhaar in block letters.",
+      "Enter your Father's or Mother's full name.",
+      "Fill your Date of Birth in DD/MM/YYYY format.",
+      "Tick your Gender (Male/Female/Other).",
+      "Enter your mobile number linked with Aadhaar.",
+      "Fill your complete permanent address with PIN code.",
+      "Write your 12-digit Aadhaar number.",
+      "Write your 10-digit PAN number.",
+      "Select your occupation (Student/Salaried/Business/etc).",
+      "Select your annual income range.",
+      "Choose account type (Regular/Salary/Joint/Minor).",
+      "If adding nominee, fill nominee name, relationship, and address.",
+      "Tick if you need ATM card or mobile banking.",
+      "Read declaration at bottom carefully.",
+      "Sign inside the signature box at the bottom.",
+      "Write your name below signature and mention place."
+    ],
+    "guide_ta": [
+      "மேல் வலது மூலையில் இன்று தேதியை எழுதவும்.",
+      "படிவத்தை சமர்ப்பிக்கும் கிளை பெயரை எழுதவும்.",
+      "ஆதார் படி முழு பெயரை பெரிய எழுத்துகளில் எழுதவும்.",
+      "தந்தை அல்லது தாய் பெயரை நிரப்பவும்.",
+      "பிறந்த தேதியை எழுதவும்.",
+      "பாலினத்தை குறிக்கவும்.",
+      "ஆதாருடன் இணைக்கப்பட்ட மொபைல் எண்ணை எழுதவும்.",
+      "நிரந்தர முகவரியை PIN குறியீட்டுடன் நிரப்பவும்.",
+      "12 இலக்க ஆதார் எண்ணை எழுதவும்.",
+      "10 இலக்க PAN எண்ணை நிரப்பவும்.",
+      "தொழிலை தேர்வு செய்யவும்.",
+      "ஆண்டு வருமானத்தை தேர்வு செய்யவும்.",
+      "கணக்கு வகையை தேர்வு செய்யவும்.",
+      "நியமன விவரங்களை நிரப்பவும்.",
+      "ATM அட்டை அல்லது மொபைல் வங்கி வேண்டுமா தேர்வு செய்யவும்.",
+      "அறிவிப்பை கவனமாக படிக்கவும்.",
+      "கீழே கையொப்பம் இடவும்.",
+      "கையொப்பத்தின் கீழ் பெயர் மற்றும் இடத்தை எழுதவும்."
+    ],
+    "fields": {
+      "nominee": {
+        "explain_en": "Nominee is the person who will receive the money if the account holder passes away.",
+        "explain_ta": "நியமன நபர் என்பது கணக்கு வைத்திருப்பவர் இறந்தால் பணத்தை பெறும் நபர்."
+      },
+      "annual income": {
+        "explain_en": "Annual income means total money you earn in one year.",
+        "explain_ta": "Annual income என்பது ஒரு வருடத்தில் சம்பாதிக்கும் மொத்த வருமானம்."
+      }
+    }
+  },
+
+  "loan_application": {
+    "keywords": [
+      "loan form",
+      "loan application form",
+      "how to fill loan form",
+      "கடன் படிவம்"
+    ],
+    "guide_en": [
+      "Write your Full Name exactly as per bank records.",
+      "Enter your complete Address with PIN code.",
+      "Fill Employment Details including employer name and designation.",
+      "Mention Loan Amount required in figures and words.",
+      "Provide Income Proof details such as salary or business income.",
+      "Sign at the bottom in the designated signature box."
+    ],
+    "guide_ta": [
+      "உங்கள் முழு பெயரை எழுதவும்.",
+      "முகவரியை PIN குறியீட்டுடன் நிரப்பவும்.",
+      "வேலை விவரங்களை எழுதவும்.",
+      "தேவையான கடன் தொகையை குறிப்பிடவும்.",
+      "வருமான சான்று விவரங்களை எழுதவும்.",
+      "கீழே கையொப்பம் இடவும்."
+    ],
+    "fields": {}
+  },
+
+  "internet_banking_registration": {
+    "keywords": [
+      "internet banking form",
+      "online banking registration",
+      "how to register internet banking",
+      "onlinesbi registration",
+      "net banking form",
+      "இணைய வங்கி பதிவு",
+      "நெட் பேங்கிங்"
+    ],
+    "guide_en": [
+      "Address the form to The Branch Manager of your SBI branch.",
+      "Write your full name exactly as per bank records (max 25 characters).",
+      "Enter your registered mobile number (10 digits).",
+      "Write your active email ID — credentials will be sent here.",
+      "Enter your date of birth in DD-MM-YY format as per bank records.",
+      "List all SBI account numbers you want to link to internet banking.",
+      "Mention whether account is Single or Joint.",
+      "Read and accept the Terms and Conditions of OnlineSBI.",
+      "Sign in the designated signature box exactly as per bank records.",
+      "Write the date of submission."
+    ],
+    "guide_ta": [
+      "படிவத்தை உங்கள் SBI கிளை மேலாளருக்கு அனுப்புங்கள்.",
+      "வங்கி பதிவு படி முழு பெயரை எழுதவும் (அதிகபட்சம் 25 எழுத்துகள்).",
+      "பதிவு செய்யப்பட்ட மொபைல் எண்ணை எழுதவும்.",
+      "செயல்படும் மின்னஞ்சல் ID எழுதவும் — நற்சான்றிதழ்கள் இங்கே அனுப்பப்படும்.",
+      "பிறந்த தேதியை DD-MM-YY வடிவத்தில் எழுதவும்.",
+      "இணைய வங்கியில் இணைக்க விரும்பும் கணக்கு எண்களை எழுதவும்.",
+      "கணக்கு தனிப்பட்டதா அல்லது கூட்டுக் கணக்கா என்று குறிப்பிடவும்.",
+      "விதிமுறைகளை படித்து ஒப்புக்கொள்ளவும்.",
+      "வங்கி பதிவு கையொப்பத்தில் கையொப்பம் இடவும்.",
+      "சமர்ப்பிக்கும் தேதியை எழுதவும்."
+    ],
+    "fields": {
+      "transaction rights": {
+        "explain_en": "Transaction rights allow you to transfer funds and pay bills online. Limited rights allow only transfers within your own accounts.",
+        "explain_ta": "பரிவர்த்தனை உரிமைகள் நிதி பரிமாற்றம் மற்றும் கட்டண செலுத்துதலை அனுமதிக்கின்றன."
+      }
+    }
+  },
+
+  "duplicate_password": {
+    "keywords": [
+      "forgot password internet banking",
+      "duplicate password",
+      "reset sbi password",
+      "onlinesbi password forgot",
+      "கடவுச்சொல் மறந்துவிட்டது",
+      "இணைய வங்கி கடவுச்சொல்"
+    ],
+    "guide_en": [
+      "First go to onlinesbi.sbi, click Forgot Password, and get a reference number.",
+      "Address the form to The Branch Manager of your SBI branch.",
+      "Write all account numbers linked to your username.",
+      "Enter the Duplicate Password Reference Number from the website.",
+      "Write your full name as per bank records (max 25 characters).",
+      "Enter your date of birth in DD-MM-YY format.",
+      "Write your registered email address — new password will be sent here.",
+      "Write your complete address for dispatch.",
+      "Read and accept the Terms and Conditions.",
+      "Sign exactly as per bank records and write the date."
+    ],
+    "guide_ta": [
+      "முதலில் onlinesbi.sbi-ல் Forgot Password கிளிக் செய்து reference number பெறவும்.",
+      "படிவத்தை உங்கள் SBI கிளை மேலாளருக்கு அனுப்புங்கள்.",
+      "உங்கள் username-உடன் இணைக்கப்பட்ட கணக்கு எண்களை எழுதவும்.",
+      "வலைதளத்திலிருந்து பெற்ற Duplicate Password Reference Number எழுதவும்.",
+      "வங்கி பதிவு படி முழு பெயரை எழுதவும்.",
+      "பிறந்த தேதியை DD-MM-YY வடிவத்தில் எழுதவும்.",
+      "பதிவு செய்யப்பட்ட மின்னஞ்சல் எழுதவும் — புதிய கடவுச்சொல் இங்கே வரும்.",
+      "முழு அஞ்சல் முகவரியை எழுதவும்.",
+      "விதிமுறைகளை படித்து ஒப்புக்கொள்ளவும்.",
+      "வங்கி பதிவு கையொப்பத்தில் கையொப்பம் இட்டு தேதி எழுதவும்."
+    ],
+    "fields": {}
+  },
+
+  "username_reactivation": {
+    "keywords": [
+      "username reactivation",
+      "reactivate internet banking",
+      "username deactivated",
+      "onlinesbi username locked",
+      "username inactive",
+      "username மறுசெயல்படுத்துதல்"
+    ],
+    "guide_en": [
+      "Address the form to The Branch Manager of the branch where your internet banking is registered.",
+      "Write your OnlineSBI username exactly as registered — it is case-sensitive.",
+      "Write your full name as the applicant.",
+      "Enter the account number of any one account linked to the deactivated username.",
+      "Write your registered email address — reactivation confirmation will be sent here.",
+      "Confirm having read and accepted the Terms and Conditions of OnlineSBI.",
+      "Sign exactly as per bank records.",
+      "Write the date of submission."
+    ],
+    "guide_ta": [
+      "இணைய வங்கி பதிவு செய்யப்பட்ட கிளை மேலாளருக்கு படிவத்தை அனுப்புங்கள்.",
+      "OnlineSBI username-ஐ சரியாக எழுதவும் — பெரிய சிறிய எழுத்து முக்கியம்.",
+      "விண்ணப்பதாரரின் முழு பெயரை எழுதவும்.",
+      "செயலிழந்த username-உடன் இணைக்கப்பட்ட ஏதேனும் ஒரு கணக்கு எண்ணை எழுதவும்.",
+      "பதிவு செய்யப்பட்ட மின்னஞ்சல் எழுதவும் — உறுதிப்படுத்தல் இங்கே வரும்.",
+      "விதிமுறைகளை படித்து ஒப்புக்கொண்டதை உறுதிப்படுத்தவும்.",
+      "வங்கி பதிவு கையொப்பத்தில் கையொப்பம் இடவும்.",
+      "சமர்ப்பிக்கும் தேதியை எழுதவும்."
+    ],
+    "fields": {}
+  },
+
+  "reset_profile_password": {
+    "keywords": [
+      "profile password reset",
+      "reset profile password sbi",
+      "forgot profile password",
+      "high value transaction password",
+      "profile கடவுச்சொல் மீட்டமைவு"
+    ],
+    "guide_en": [
+      "First go to OnlineSBI, initiate a Reset Profile Password request to get a reference number.",
+      "Address the form to The Branch Manager of the branch you selected online.",
+      "Write all account numbers linked to your username.",
+      "Enter the Reset Profile Password Reference Number from the website.",
+      "Write your full name as per bank records (max 25 characters).",
+      "Enter your date of birth in DD-MM-YY format.",
+      "Write your registered email address.",
+      "Write your complete address as per bank records.",
+      "Accept the Terms and Conditions.",
+      "Sign exactly as per bank records and write the date."
+    ],
+    "guide_ta": [
+      "OnlineSBI-ல் Reset Profile Password கோரிக்கையை தொடங்கி reference number பெறவும்.",
+      "ஆன்லைனில் தேர்ந்தெடுத்த கிளை மேலாளருக்கு படிவத்தை அனுப்புங்கள்.",
+      "username-உடன் இணைக்கப்பட்ட கணக்கு எண்களை எழுதவும்.",
+      "வலைதளத்திலிருந்து பெற்ற Reference Number எழுதவும்.",
+      "வங்கி பதிவு படி முழு பெயரை எழுதவும்.",
+      "பிறந்த தேதியை DD-MM-YY வடிவத்தில் எழுதவும்.",
+      "பதிவு செய்யப்பட்ட மின்னஞ்சல் எழுதவும்.",
+      "வங்கி பதிவு படி முழு முகவரியை எழுதவும்.",
+      "விதிமுறைகளை ஒப்புக்கொள்ளவும்.",
+      "வங்கி பதிவு கையொப்பத்தில் கையொப்பம் இட்டு தேதி எழுதவும்."
+    ],
+    "fields": {
+      "profile password": {
+        "explain_en": "Profile password is different from sign-on password. It is used for high-value transactions and sensitive operations in internet banking.",
+        "explain_ta": "Profile password என்பது sign-on password-இலிருந்து வேறுபட்டது. இது அதிக மதிப்புள்ள பரிவர்த்தனைகளுக்கு பயன்படுகிறது."
+      }
+    }
+  },
+
+  "link_ppf_loan": {
+    "keywords": [
+      "link ppf account internet banking",
+      "link loan account online",
+      "ppf account linking form",
+      "annexure i linking",
+      "PPF கணக்கு இணைப்பு"
+    ],
+    "guide_en": [
+      "Write the branch name and date at the top.",
+      "Enter your existing OnlineSBI username exactly as registered.",
+      "Write your primary account number (the account linked to internet banking).",
+      "Write the names of all account holders and mode of operation.",
+      "In the table, list each PPF or Loan account to be linked with: account type, account holder name, and account number.",
+      "Confirm you are aware that joint accounts can only be linked if mode is Either or Survivor or Anyone or Survivor.",
+      "All account holders must sign with their names.",
+      "Submit at your SBI branch."
+    ],
+    "guide_ta": [
+      "கிளை பெயர் மற்றும் தேதியை மேலே எழுதவும்.",
+      "பதிவு செய்யப்பட்ட OnlineSBI username-ஐ சரியாக எழுதவும்.",
+      "இணைய வங்கியுடன் இணைக்கப்பட்ட முதன்மை கணக்கு எண்ணை எழுதவும்.",
+      "அனைத்து கணக்கு வைத்திருப்பவர்களின் பெயர் மற்றும் நடத்தை முறையை எழுதவும்.",
+      "அட்டவணையில் PPF அல்லது கடன் கணக்கு வகை, பெயர், கணக்கு எண் நிரப்பவும்.",
+      "கூட்டுக் கணக்குகளை இணைக்க Either or Survivor முறை இருக்க வேண்டும் என்று தெரிந்திருப்பதை உறுதிப்படுத்தவும்.",
+      "அனைத்து கணக்கு வைத்திருப்பவர்களும் கையொப்பம் இடவும்.",
+      "SBI கிளையில் சமர்ப்பிக்கவும்."
+    ],
+    "fields": {}
+  },
+
+  "nomination_da1": {
+    "keywords": [
+      "add nominee bank account",
+      "nomination form da1",
+      "how to nominate",
+      "bank nomination",
+      "nominee add form",
+      "நியமன நபரை சேர்க்க",
+      "வங்கி நியமன படிவம்"
+    ],
+    "guide_en": [
+      "Fill the nature of deposit (Savings/Current/Fixed Deposit/RD).",
+      "Write the account number for which you are adding a nominee.",
+      "Write the full name of the nominee in capital letters.",
+      "Write the nominee's complete address.",
+      "Write the relationship between you and the nominee (e.g., Wife, Son, Daughter).",
+      "Write the nominee's age.",
+      "If nominee is a minor (below 18), write their date of birth and appoint a guardian.",
+      "Write guardian's name and address if nominee is a minor.",
+      "Write the place and date of signing.",
+      "Sign or put thumb impression — if thumb impression, two witnesses must sign.",
+      "Witnesses must write their name and address."
+    ],
+    "guide_ta": [
+      "வைப்பு வகையை எழுதவும் (சேமிப்பு/நடப்பு/நிலையான வைப்பு/RD).",
+      "நியமன நபரை சேர்க்க விரும்பும் கணக்கு எண்ணை எழுதவும்.",
+      "நியமன நபரின் முழு பெயரை பெரிய எழுத்துகளில் எழுதவும்.",
+      "நியமன நபரின் முழு முகவரியை எழுதவும்.",
+      "உங்களுக்கும் நியமன நபருக்கும் உள்ள உறவை குறிப்பிடவும்.",
+      "நியமன நபரின் வயதை எழுதவும்.",
+      "நியமன நபர் சிறுவராக இருந்தால் பிறந்த தேதி மற்றும் பாதுகாவலர் விவரம் எழுதவும்.",
+      "இடம் மற்றும் தேதியை எழுதவும்.",
+      "கையொப்பம் அல்லது கட்டை விரல் ரேகை இடவும் — கட்டை விரல் ரேகையாக இருந்தால் இரண்டு சாட்சிகள் தேவை.",
+      "சாட்சிகள் பெயர் மற்றும் முகவரி எழுதவும்."
+    ],
+    "fields": {
+      "minor nominee": {
+        "explain_en": "If your nominee is below 18 years, you must appoint a guardian who will receive the money on behalf of the minor until they turn 18.",
+        "explain_ta": "நியமன நபர் 18 வயதிற்கு கீழ் இருந்தால், அவர் 18 வயது நிறையும் வரை பணத்தை பெறும் பாதுகாவலரை நியமிக்க வேண்டும்."
+      }
+    }
+  },
+
+  "nomination_da2": {
+    "keywords": [
+      "cancel nomination",
+      "remove nominee",
+      "nomination cancellation form",
+      "da2 form",
+      "நியமனத்தை ரத்து செய்",
+      "nominee நீக்கம்"
+    ],
+    "guide_en": [
+      "Write your full name and complete address as the depositor.",
+      "For joint accounts, write all account holders' names and addresses.",
+      "Write the name and address of the nominee being cancelled.",
+      "In the table, write the nature of account (SB/TD/RD), account number, and any additional details.",
+      "Write the place and date.",
+      "All account holders must sign — for joint accounts all must sign.",
+      "If thumb impression is used, two witnesses must sign with their name, address, and date."
+    ],
+    "guide_ta": [
+      "வைப்பாளரின் முழு பெயர் மற்றும் முகவரியை எழுதவும்.",
+      "கூட்டுக் கணக்காக இருந்தால் அனைத்து கணக்கு வைத்திருப்பவர்களின் பெயர் எழுதவும்.",
+      "ரத்து செய்யப்படும் நியமன நபரின் பெயர் மற்றும் முகவரி எழுதவும்.",
+      "அட்டவணையில் கணக்கு வகை, கணக்கு எண் எழுதவும்.",
+      "இடம் மற்றும் தேதியை எழுதவும்.",
+      "அனைத்து கணக்கு வைத்திருப்பவர்களும் கையொப்பம் இடவும்.",
+      "கட்டை விரல் ரேகையாக இருந்தால் இரண்டு சாட்சிகள் தேவை."
+    ],
+    "fields": {}
+  },
+
+  "nomination_da3": {
+    "keywords": [
+      "change nominee",
+      "update nominee",
+      "variation of nomination",
+      "da3 form",
+      "replace nominee",
+      "நியமன நபரை மாற்று",
+      "nominee மாற்றம்"
+    ],
+    "guide_en": [
+      "Write your full name and address as the depositor.",
+      "Write the old nominee's name, address, relationship, and age in the cancellation table.",
+      "In the deposit details table, write account type, account number, and details.",
+      "Write the new nominee's full name and complete address.",
+      "Write the new nominee's relationship with you.",
+      "Write the new nominee's age.",
+      "If new nominee is a minor, write their date of birth and appoint a guardian.",
+      "Write guardian's name and address if new nominee is a minor.",
+      "Write place and date, then sign.",
+      "For joint accounts, all holders must sign.",
+      "If thumb impression, two witnesses must sign."
+    ],
+    "guide_ta": [
+      "வைப்பாளரின் முழு பெயர் மற்றும் முகவரியை எழுதவும்.",
+      "பழைய நியமன நபரின் பெயர், முகவரி, உறவு, வயதை ரத்து அட்டவணையில் எழுதவும்.",
+      "வைப்பு விவர அட்டவணையில் கணக்கு வகை மற்றும் எண் எழுதவும்.",
+      "புதிய நியமன நபரின் முழு பெயர் மற்றும் முகவரியை எழுதவும்.",
+      "புதிய நியமன நபருக்கான உங்கள் உறவை எழுதவும்.",
+      "புதிய நியமன நபரின் வயதை எழுதவும்.",
+      "புதிய நியமன நபர் சிறுவராக இருந்தால் பிறந்த தேதி மற்றும் பாதுகாவலர் விவரம் எழுதவும்.",
+      "இடம் மற்றும் தேதி எழுதி கையொப்பம் இடவும்.",
+      "கூட்டுக் கணக்காக இருந்தால் அனைவரும் கையொப்பம் இடவும்.",
+      "கட்டை விரல் ரேகையாக இருந்தால் இரண்டு சாட்சிகள் தேவை."
+    ],
+    "fields": {}
+  },
+
+  "ppf_account_opening": {
+    "keywords": [
+      "ppf account opening form",
+      "public provident fund form",
+      "ppf form 1",
+      "open ppf account",
+      "PPF கணக்கு திறக்க",
+      "பொது வருங்கால வைப்பு நிதி"
+    ],
+    "guide_en": [
+      "Address the form to The Postmaster or Branch Manager where you are opening the account.",
+      "Write your full name as account holder in capital letters as per PAN card.",
+      "Write the initial deposit amount in figures and words (minimum Rs. 500).",
+      "Mention payment mode: Cash, Cheque, or Demand Draft.",
+      "Write your 12-digit Aadhaar number.",
+      "Write your 10-digit PAN number — mandatory for PPF.",
+      "Fill your present address and permanent address with PIN code.",
+      "Write your mobile number and email ID.",
+      "Select account type: Single, or Through Guardian for Minor.",
+      "If opening for a minor, write date of birth proof details (certificate number, date, issuing authority).",
+      "Provide identity and address proof document details.",
+      "Sign three times as specimen signatures.",
+      "Declare you have no other PPF account anywhere in the country.",
+      "Fill nomination details: nominee name, address, relationship, and share percentage.",
+      "Get two witnesses to sign the nomination section."
+    ],
+    "guide_ta": [
+      "கணக்கு திறக்கும் தபால் நிலையம் அல்லது கிளை மேலாளருக்கு படிவத்தை அனுப்புங்கள்.",
+      "PAN அட்டை படி கணக்கு வைத்திருப்பவரின் முழு பெயரை பெரிய எழுத்துகளில் எழுதவும்.",
+      "ஆரம்ப வைப்புத் தொகையை எண்ணிலும் வார்த்தையிலும் எழுதவும் (குறைந்தபட்சம் ₹500).",
+      "பணம் செலுத்தும் முறை: பணம், காசோலை அல்லது DD குறிப்பிடவும்.",
+      "12 இலக்க ஆதார் எண்ணை எழுதவும்.",
+      "10 இலக்க PAN எண்ணை எழுதவும் — PPF-க்கு கட்டாயம்.",
+      "தற்போதைய மற்றும் நிரந்தர முகவரியை PIN குறியீட்டுடன் நிரப்பவும்.",
+      "மொபைல் எண் மற்றும் மின்னஞ்சல் எழுதவும்.",
+      "கணக்கு வகை தேர்வு செய்யவும்: தனிப்பட்டது அல்லது சிறுவருக்காக பாதுகாவலர் மூலம்.",
+      "சிறுவருக்கான கணக்கு திறந்தால், பிறப்பு சான்றிதழ் விவரங்களை எழுதவும்.",
+      "அடையாள மற்றும் முகவரி சான்று ஆவண விவரங்களை எழுதவும்.",
+      "மாதிரி கையொப்பங்களை மூன்று முறை இடவும்.",
+      "நாட்டில் வேறு எங்கும் PPF கணக்கு இல்லை என்று அறிவிக்கவும்.",
+      "நியமன விவரங்களை நிரப்பவும்: பெயர், முகவரி, உறவு, சதவீதம்.",
+      "நியமன பிரிவில் இரண்டு சாட்சிகள் கையொப்பம் பெறவும்."
+    ],
+    "fields": {
+      "eee tax benefit": {
+        "explain_en": "PPF offers EEE (Exempt-Exempt-Exempt) tax benefit: deposits are deductible under Section 80C, interest earned is tax-free, and maturity amount is tax-free.",
+        "explain_ta": "PPF மூன்று வரி விலக்கு அளிக்கிறது: Section 80C-ல் வைப்பு கழிவு, வட்டி வரி இல்லாமல், முதிர்வு தொகையும் வரி இல்லாமல்."
+      }
+    }
+  },
+
+  "ppf_loan_withdrawal": {
+    "keywords": [
+      "ppf loan form",
+      "ppf withdrawal form",
+      "ppf form 2",
+      "withdraw from ppf",
+      "loan against ppf",
+      "PPF கடன்",
+      "PPF திரும்பப் பெறுதல்"
+    ],
+    "guide_en": [
+      "Write your name or guardian name if it is a minor's account.",
+      "Write your PPF account number exactly as on the passbook.",
+      "Write the amount you want to withdraw or borrow in figures and words.",
+      "For loan: ensure account is between 3rd and 6th financial year.",
+      "For withdrawal: ensure account is in 7th year or later.",
+      "If minor's account, certify that the amount is for the minor who is alive and still a minor.",
+      "Choose your preferred payment mode: credit to savings account, demand draft, or cash.",
+      "If credit to savings account, write the savings account number and branch name.",
+      "Certify that all conditions for loan or withdrawal have been complied with.",
+      "List all documents attached.",
+      "Sign and write the date."
+    ],
+    "guide_ta": [
+      "உங்கள் பெயர் அல்லது சிறுவரின் கணக்காக இருந்தால் பாதுகாவலர் பெயரை எழுதவும்.",
+      "PPF கணக்கு எண்ணை passbook படி சரியாக எழுதவும்.",
+      "திரும்பப் பெற அல்லது கடன் வாங்க விரும்பும் தொகையை எண்ணிலும் வார்த்தையிலும் எழுதவும்.",
+      "கடன்: கணக்கு 3-6 நிதியாண்டுக்கு இடையில் இருக்க வேண்டும்.",
+      "திரும்பப் பெறுதல்: கணக்கு 7ஆம் ஆண்டு அல்லது அதற்குப் பிறகு இருக்க வேண்டும்.",
+      "சிறுவரின் கணக்காக இருந்தால், சிறுவர் உயிருடன் இருக்கிறார் என்று சான்றளிக்கவும்.",
+      "பணம் பெறும் முறை தேர்வு செய்யவும்: சேமிப்பு கணக்கு வரவு, demand draft அல்லது பணம்.",
+      "சேமிப்பு கணக்கு வரவாக வேண்டுமென்றால் கணக்கு எண் மற்றும் கிளை பெயர் எழுதவும்.",
+      "கடன் அல்லது திரும்பப் பெறுதல் நிபந்தனைகள் பூர்த்தி செய்யப்பட்டதை சான்றளிக்கவும்.",
+      "இணைக்கப்பட்ட ஆவணங்களை பட்டியலிடவும்.",
+      "கையொப்பம் இட்டு தேதி எழுதவும்."
+    ],
+    "fields": {}
+  },
+
+  "ppf_closure": {
+    "keywords": [
+      "ppf account closure",
+      "close ppf account",
+      "ppf maturity form",
+      "ppf form 3",
+      "PPF கணக்கு மூடு",
+      "PPF முதிர்வு"
+    ],
+    "guide_en": [
+      "Write the name of the Post Office or Bank branch where your PPF account is held.",
+      "Write the date of submitting this form.",
+      "Write your PPF account number.",
+      "Submit the original passbook along with this form.",
+      "Write the maturity date of your account (15 years from end of financial year of opening).",
+      "Choose payment mode: credit to savings account, demand draft, or cash.",
+      "If credit to savings account, write account number and branch name.",
+      "Sign the form."
+    ],
+    "guide_ta": [
+      "PPF கணக்கு உள்ள தபால் நிலையம் அல்லது கிளையின் பெயரை எழுதவும்.",
+      "படிவம் சமர்ப்பிக்கும் தேதியை எழுதவும்.",
+      "PPF கணக்கு எண்ணை எழுதவும்.",
+      "அசல் passbook-ஐ இந்த படிவத்துடன் சமர்ப்பிக்கவும்.",
+      "கணக்கின் முதிர்வு தேதியை எழுதவும் (திறந்த நிதியாண்டின் முடிவிலிருந்து 15 ஆண்டுகள்).",
+      "பணம் பெறும் முறை தேர்வு செய்யவும்.",
+      "சேமிப்பு கணக்கு வரவாக வேண்டுமென்றால் கணக்கு எண் மற்றும் கிளை பெயர் எழுதவும்.",
+      "கையொப்பம் இடவும்."
+    ],
+    "fields": {}
+  },
+
+  "ppf_extension": {
+    "keywords": [
+      "ppf extension form",
+      "extend ppf account",
+      "ppf form 4",
+      "ppf 5 year extension",
+      "PPF நீட்டிப்பு"
+    ],
+    "guide_en": [
+      "Write your full name as account holder.",
+      "Write your PPF account number.",
+      "Write the original account opening date.",
+      "Write the maturity date (exactly 15 years from opening).",
+      "Request extension for further 5-year block period.",
+      "Confirm you have understood extension terms: no new deposits in first year, can withdraw freely, prevailing interest rate applies.",
+      "Declare you continue to be a Resident Indian citizen.",
+      "Write date, sign, and write your current address."
+    ],
+    "guide_ta": [
+      "கணக்கு வைத்திருப்பவரின் முழு பெயரை எழுதவும்.",
+      "PPF கணக்கு எண்ணை எழுதவும்.",
+      "கணக்கு திறந்த அசல் தேதியை எழுதவும்.",
+      "முதிர்வு தேதியை எழுதவும் (திறந்த நாளிலிருந்து சரியாக 15 ஆண்டுகள்).",
+      "மேலும் 5 ஆண்டு காலத்திற்கு நீட்டிப்பு கோரவும்.",
+      "நீட்டிப்பு விதிமுறைகளை புரிந்துகொண்டதை உறுதிப்படுத்தவும்.",
+      "இந்திய குடிமகனாக தொடர்வதை அறிவிக்கவும்.",
+      "தேதி எழுதி கையொப்பம் இட்டு தற்போதைய முகவரியை எழுதவும்."
+    ],
+    "fields": {}
+  },
+
+  "scss_account_opening": {
+    "keywords": [
+      "scss account opening",
+      "senior citizen savings scheme form",
+      "scss form 1",
+      "open scss account",
+      "மூத்த குடிமக்கள் சேமிப்பு திட்டம்",
+      "SCSS கணக்கு திறக்க"
+    ],
+    "guide_en": [
+      "Address the form to The Postmaster or Branch Manager.",
+      "Write the applicant names and initial deposit amount in figures and words (minimum Rs. 1000, maximum Rs. 30 lakhs).",
+      "Specify payment mode: Cash (only below Rs. 50,000), Cheque, or Demand Draft with number and date.",
+      "Write first account holder's full name in capitals as per PAN card.",
+      "Write father or husband name.",
+      "Write date of birth in DD/MM/YYYY format — must show age 60 or above.",
+      "Write date of birth in words also.",
+      "For joint account, fill second holder's name and date of birth (spouse only).",
+      "Write 12-digit Aadhaar number of both holders.",
+      "Write 10-digit PAN of both holders — mandatory.",
+      "Write present and permanent address with PIN code.",
+      "Write mobile number and email ID.",
+      "Select account type: Single or Joint.",
+      "Write age proof document details (certificate number, issue date, issuing authority).",
+      "Write KYC document details.",
+      "Sign three times as specimen signatures.",
+      "Declare you are a Resident Indian citizen.",
+      "Declare no other SCSS accounts or list existing ones.",
+      "Fill nomination table: nominee name, address, Aadhaar, DOB if minor, share percentage.",
+      "If nominee is a minor, appoint a guardian with name and address.",
+      "Two witnesses must sign the nomination section."
+    ],
+    "guide_ta": [
+      "தபால் நிலையம் அல்லது கிளை மேலாளருக்கு படிவத்தை அனுப்புங்கள்.",
+      "விண்ணப்பதாரர் பெயர் மற்றும் ஆரம்ப வைப்பு தொகையை எண்ணிலும் வார்த்தையிலும் எழுதவும்.",
+      "பணம் செலுத்தும் முறை குறிப்பிடவும்: பணம் (₹50,000-க்கு கீழ் மட்டும்), காசோலை, அல்லது DD.",
+      "முதல் கணக்கு வைத்திருப்பவரின் முழு பெயரை PAN அட்டை படி எழுதவும்.",
+      "தந்தை அல்லது கணவர் பெயரை எழுதவும்.",
+      "பிறந்த தேதியை DD/MM/YYYY வடிவத்தில் எழுதவும் — 60 வயது அல்லது அதற்கு மேல் இருக்க வேண்டும்.",
+      "பிறந்த தேதியை வார்த்தைகளிலும் எழுதவும்.",
+      "கூட்டுக் கணக்குக்கு, இரண்டாம் வைத்திருப்பவர் (துணைவர் மட்டும்) பெயர் மற்றும் பிறந்த தேதி எழுதவும்.",
+      "இருவரின் 12 இலக்க ஆதார் எண்களை எழுதவும்.",
+      "இருவரின் 10 இலக்க PAN எண்களை எழுதவும் — கட்டாயம்.",
+      "தற்போதைய மற்றும் நிரந்தர முகவரியை PIN குறியீட்டுடன் எழுதவும்.",
+      "மொபைல் எண் மற்றும் மின்னஞ்சல் எழுதவும்.",
+      "கணக்கு வகை தேர்வு செய்யவும்: தனிப்பட்டது அல்லது கூட்டு.",
+      "வயது சான்று ஆவண விவரங்களை எழுதவும்.",
+      "KYC ஆவண விவரங்களை எழுதவும்.",
+      "மாதிரி கையொப்பங்களை மூன்று முறை இடவும்.",
+      "இந்திய குடிமகன் என்று அறிவிக்கவும்.",
+      "வேறு SCSS கணக்குகள் இல்லை என்று அறிவிக்கவும் அல்லது உள்ளதை பட்டியலிடவும்.",
+      "நியமன அட்டவணையை நிரப்பவும்.",
+      "நியமன நபர் சிறுவராக இருந்தால் பாதுகாவலர் விவரம் எழுதவும்.",
+      "நியமன பிரிவில் இரண்டு சாட்சிகள் கையொப்பம் பெறவும்."
+    ],
+    "fields": {
+      "vrs retiree": {
+        "explain_en": "VRS or superannuation retirees aged 55-60 can open SCSS but must apply within 1 month of receiving retirement benefits (PF, gratuity, commutation).",
+        "explain_ta": "VRS எடுத்த 55-60 வயதினர் SCSS திறக்கலாம் ஆனால் ஓய்வூதியம் பெற்ற ஒரு மாதத்திற்குள் விண்ணப்பிக்க வேண்டும்."
+      }
+    }
+  },
+
+  "scss_premature_closure": {
+    "keywords": [
+      "scss premature closure",
+      "close scss before maturity",
+      "scss form 2",
+      "SCSS முன்கூட்டியே மூடு"
+    ],
+    "guide_en": [
+      "Address the form to the branch where your SCSS account is held.",
+      "Write your SCSS account number exactly as on passbook.",
+      "Write current balance in figures and words.",
+      "Choose payment mode: credit to savings account, demand draft, or cash.",
+      "Declare conditions for premature closure are complied with.",
+      "Note: Premature closure is NOT allowed before 1 year. Penalty: 1.5% for year 1-2, 1% for year 2-5.",
+      "List all documents attached (original passbook is mandatory).",
+      "Write date and sign. For joint accounts, both holders must sign."
+    ],
+    "guide_ta": [
+      "SCSS கணக்கு உள்ள கிளை மேலாளருக்கு படிவம் அனுப்புங்கள்.",
+      "SCSS கணக்கு எண்ணை passbook படி சரியாக எழுதவும்.",
+      "தற்போதைய இருப்பை எண்ணிலும் வார்த்தையிலும் எழுதவும்.",
+      "பணம் பெறும் முறை தேர்வு செய்யவும்.",
+      "முன்கூட்டியே மூடுவதற்கான நிபந்தனைகள் பூர்த்தி செய்யப்பட்டதை அறிவிக்கவும்.",
+      "கவனம்: 1 ஆண்டுக்கு முன்பு மூட அனுமதி இல்லை. அபராதம்: 1-2 ஆண்டு 1.5%, 2-5 ஆண்டு 1%.",
+      "இணைக்கப்பட்ட ஆவணங்களை பட்டியலிடவும் (அசல் passbook கட்டாயம்).",
+      "தேதி எழுதி கையொப்பம் இடவும். கூட்டுக் கணக்காக இருந்தால் இருவரும் கையொப்பம் இடவும்."
+    ],
+    "fields": {}
+  },
+
+  "scss_extension": {
+    "keywords": [
+      "scss extension form",
+      "extend scss account",
+      "scss form 4",
+      "SCSS நீட்டிப்பு"
+    ],
+    "guide_en": [
+      "Address the form to the branch where your SCSS account is held.",
+      "Write both account holders' names (for joint account).",
+      "Write your SCSS account number.",
+      "Write the original account opening date.",
+      "Write the maturity date (5 years from opening).",
+      "Request extension for a further 3-year period.",
+      "Confirm you have understood extension terms: no new deposits, no penalty for premature closure during extension.",
+      "Declare you continue to be a Resident Indian citizen.",
+      "Write date, sign, and write your current name and address."
+    ],
+    "guide_ta": [
+      "SCSS கணக்கு உள்ள கிளை மேலாளருக்கு படிவம் அனுப்புங்கள்.",
+      "கூட்டுக் கணக்காக இருந்தால் இருவர் பெயரையும் எழுதவும்.",
+      "SCSS கணக்கு எண்ணை எழுதவும்.",
+      "கணக்கு திறந்த அசல் தேதியை எழுதவும்.",
+      "முதிர்வு தேதியை எழுதவும் (திறந்த நாளிலிருந்து 5 ஆண்டுகள்).",
+      "மேலும் 3 ஆண்டு காலத்திற்கு நீட்டிப்பு கோரவும்.",
+      "நீட்டிப்பு விதிமுறைகளை புரிந்துகொண்டதை உறுதிப்படுத்தவும்.",
+      "இந்திய குடிமகனாக தொடர்வதை அறிவிக்கவும்.",
+      "தேதி எழுதி கையொப்பம் இட்டு தற்போதைய பெயர் மற்றும் முகவரியை எழுதவும்."
+    ],
+    "fields": {}
+  },
+
+  "ssa_account_opening": {
+    "keywords": [
+      "sukanya samriddhi form",
+      "ssa form 1",
+      "sukanya samriddhi account opening",
+      "girl child savings scheme",
+      "சுகன்யா சம்ருத்தி கணக்கு",
+      "பெண் குழந்தை சேமிப்பு திட்டம்"
+    ],
+    "guide_en": [
+      "Paste a recent passport-size photograph of the girl child.",
+      "Write the girl child's full name as per birth certificate in capitals — she is the depositor.",
+      "Write the girl child's date of birth in DD/MM/YYYY format — must be below 10 years.",
+      "Write the date of birth in words.",
+      "Write the guardian's full name (father, mother, or court-appointed guardian).",
+      "Write the guardian's date of birth.",
+      "Write the guardian's 12-digit Aadhaar number.",
+      "Write the guardian's 10-digit PAN number.",
+      "Write the guardian's present and permanent address with PIN code.",
+      "Write the guardian's mobile number and email.",
+      "Account type is pre-filled as Minor.",
+      "Write the girl child's birth certificate details: certificate number, date of issue, and issuing authority.",
+      "Write KYC document details for the guardian.",
+      "Sign three times as specimen signatures.",
+      "Declare no other SSA exists for this girl child anywhere.",
+      "Declare both guardian and girl child are Resident Indian citizens.",
+      "Fill nomination details.",
+      "Get two witnesses to sign."
+    ],
+    "guide_ta": [
+      "பெண் குழந்தையின் சமீபத்திய பாஸ்போர்ட் அளவு புகைப்படம் ஒட்டவும்.",
+      "பிறப்பு சான்றிதழ் படி பெண் குழந்தையின் முழு பெயரை பெரிய எழுத்துகளில் எழுதவும் — அவளே வைப்பாளர்.",
+      "பெண் குழந்தையின் பிறந்த தேதியை DD/MM/YYYY வடிவத்தில் எழுதவும் — 10 வயதிற்கு கீழ் இருக்க வேண்டும்.",
+      "பிறந்த தேதியை வார்த்தைகளிலும் எழுதவும்.",
+      "பாதுகாவலரின் முழு பெயரை எழுதவும் (தந்தை, தாய் அல்லது நீதிமன்றம் நியமித்தவர்).",
+      "பாதுகாவலரின் பிறந்த தேதியை எழுதவும்.",
+      "பாதுகாவலரின் 12 இலக்க ஆதார் எண்ணை எழுதவும்.",
+      "பாதுகாவலரின் 10 இலக்க PAN எண்ணை எழுதவும்.",
+      "பாதுகாவலரின் தற்போதைய மற்றும் நிரந்தர முகவரியை PIN குறியீட்டுடன் எழுதவும்.",
+      "பாதுகாவலரின் மொபைல் எண் மற்றும் மின்னஞ்சல் எழுதவும்.",
+      "கணக்கு வகை சிறுவர் என்று முன்பே நிரப்பப்பட்டிருக்கும்.",
+      "பெண் குழந்தையின் பிறப்பு சான்றிதழ் விவரங்களை எழுதவும்: சான்றிதழ் எண், வழங்கிய தேதி, வழங்கிய அதிகாரி.",
+      "பாதுகாவலருக்கான KYC ஆவண விவரங்களை எழுதவும்.",
+      "மாதிரி கையொப்பங்களை மூன்று முறை இடவும்.",
+      "இந்த பெண் குழந்தையின் பெயரில் வேறு எங்கும் SSA இல்லை என்று அறிவிக்கவும்.",
+      "பாதுகாவலரும் குழந்தையும் இந்திய குடிமக்கள் என்று அறிவிக்கவும்.",
+      "நியமன விவரங்களை நிரப்பவும்.",
+      "இரண்டு சாட்சிகள் கையொப்பம் பெறவும்."
+    ],
+    "fields": {
+      "depositor": {
+        "explain_en": "In SSA, the depositor is the girl child herself, not the parent. The parent or guardian opens and manages the account on her behalf until she turns 18.",
+        "explain_ta": "SSA-ல் வைப்பாளர் பெண் குழந்தை, பெற்றோர் அல்ல. பெற்றோர் அல்லது பாதுகாவலர் அவள் 18 வயது நிறையும் வரை கணக்கை நிர்வகிக்கிறார்கள்."
+      }
+    }
+  },
+
+  "nps_registration": {
+    "keywords": [
+      "nps registration form",
+      "national pension system",
+      "csrf 1 form",
+      "open nps account",
+      "pran registration",
+      "தேசிய ஓய்வூதிய திட்டம்",
+      "NPS கணக்கு"
+    ],
+    "guide_en": [
+      "Fill in black ink in BLOCK LETTERS throughout the form.",
+      "Write your full name as per official ID in Section 1.",
+      "Write your date of birth in DD/MM/YYYY format.",
+      "Write your gender.",
+      "Write your father's name.",
+      "Write your PAN number — mandatory.",
+      "Write your Aadhaar number.",
+      "Write your present and permanent address with PIN code.",
+      "Write your mobile number and email ID.",
+      "Write your occupation and annual income details.",
+      "Declare if you are a Politically Exposed Person (PEP).",
+      "Write your bank account details for contributions and withdrawals.",
+      "Fill nomination section: up to 3 nominees with name, relationship, address, and share percentage.",
+      "Choose your Pension Fund Manager from the list.",
+      "Choose investment option: Auto Choice or Active Choice.",
+      "If Active Choice, specify allocation percentage across E (equity), C (corporate bonds), G (government securities).",
+      "Attach passport-size photograph without stapling.",
+      "Sign the declaration section.",
+      "Attach self-attested copies of PAN, Aadhaar, and address proof."
+    ],
+    "guide_ta": [
+      "படிவம் முழுவதும் கருப்பு மை, பெரிய எழுத்துகளில் நிரப்பவும்.",
+      "Section 1-ல் அதிகாரப்பூர்வ ID படி முழு பெயரை எழுதவும்.",
+      "பிறந்த தேதியை DD/MM/YYYY வடிவத்தில் எழுதவும்.",
+      "பாலினம் குறிப்பிடவும்.",
+      "தந்தையின் பெயரை எழுதவும்.",
+      "PAN எண்ணை எழுதவும் — கட்டாயம்.",
+      "ஆதார் எண்ணை எழுதவும்.",
+      "தற்போதைய மற்றும் நிரந்தர முகவரியை PIN குறியீட்டுடன் எழுதவும்.",
+      "மொபைல் எண் மற்றும் மின்னஞ்சல் எழுதவும்.",
+      "தொழில் மற்றும் ஆண்டு வருமான விவரங்களை எழுதவும்.",
+      "நீங்கள் அரசியல் வெளிப்பட்ட நபரா என்று தெரிவிக்கவும்.",
+      "வங்கி கணக்கு விவரங்களை எழுதவும்.",
+      "நியமன பிரிவை நிரப்பவும்: 3 நியமன நபர் வரை, சதவீதம் மொத்தம் 100% ஆக வேண்டும்.",
+      "ஓய்வூதிய நிதி மேலாளரை பட்டியலிலிருந்து தேர்வு செய்யவும்.",
+      "முதலீட்டு விருப்பம் தேர்வு செய்யவும்: Auto Choice அல்லது Active Choice.",
+      "Active Choice-ல் E, C, G வகுப்புகளில் சதவீத ஒதுக்கீடு குறிப்பிடவும்.",
+      "பாஸ்போர்ட் அளவு புகைப்படம் ஒட்டவும் — ஸ்டேபிள் செய்யாதீர்கள்.",
+      "அறிவிப்பு பிரிவில் கையொப்பம் இடவும்.",
+      "PAN, ஆதார், முகவரி சான்றின் சுய சான்றளிக்கப்பட்ட நகல்களை இணைக்கவும்."
+    ],
+    "fields": {
+      "auto choice": {
+        "explain_en": "Auto Choice automatically allocates your investments across equity, bonds, and government securities based on your age. As you get older, equity allocation reduces.",
+        "explain_ta": "Auto Choice உங்கள் வயதின் அடிப்படையில் தானாகவே பங்குகள், பத்திரங்கள், அரசு பத்திரங்களில் முதலீட்டை பிரிக்கும்."
+      },
+      "active choice": {
+        "explain_en": "Active Choice lets you decide how to split your investment: E (equity, max 50%), C (corporate bonds), G (government securities).",
+        "explain_ta": "Active Choice-ல் நீங்களே முதலீட்டை பிரிக்கலாம்: E (பங்குகள், அதிகபட்சம் 50%), C (நிறுவன பத்திரங்கள்), G (அரசு பத்திரங்கள்)."
+      }
+    }
+  },
+
+  "form_15g": {
+    "keywords": [
+      "form 15g",
+      "tds exemption form",
+      "no tds on interest",
+      "15g declaration",
+      "வட்டிக்கு TDS இல்லை",
+      "Form 15G வரி"
+    ],
+    "guide_en": [
+      "Write your full name exactly as per PAN card.",
+      "Write your 10-digit PAN — mandatory, form is invalid without PAN.",
+      "Write your status: Individual, HUF, AOP, etc.",
+      "Write the financial year (e.g., 2025-2026).",
+      "Write your residential status: Resident or Non-Resident.",
+      "Write your complete address with PIN code.",
+      "Mention whether you have been assessed to tax in last 6 years. If yes, mention the assessment year.",
+      "Write the estimated income from this bank/deposit for which 15G is being submitted.",
+      "Write your estimated total income from ALL sources for the year — must be below Rs. 2.5 lakhs for individuals below 60.",
+      "If you submitted 15G to other banks this year, mention total number and aggregate amount.",
+      "In the income details table, write account number, nature of income, section, and amount.",
+      "Write place and date.",
+      "Sign in the declarant signature box."
+    ],
+    "guide_ta": [
+      "PAN அட்டை படி முழு பெயரை எழுதவும்.",
+      "10 இலக்க PAN எழுதவும் — கட்டாயம், இல்லாமல் படிவம் செல்லாது.",
+      "நிலை குறிப்பிடவும்: Individual, HUF, AOP போன்றவை.",
+      "நிதியாண்டை எழுதவும் (எ.கா. 2025-2026).",
+      "வசிப்பிட நிலை: Resident அல்லது Non-Resident.",
+      "PIN குறியீட்டுடன் முழு முகவரியை எழுதவும்.",
+      "கடந்த 6 ஆண்டுகளில் வரி மதிப்பீடு நடந்துள்ளதா என்று குறிப்பிடவும்.",
+      "இந்த வங்கி/வைப்பிலிருந்து எதிர்பார்க்கும் வட்டி வருமானத்தை எழுதவும்.",
+      "அனைத்து வருமான ஆதாரங்களிலிருந்தும் மொத்த வருமானத்தை எழுதவும் — 60 வயதிற்கு கீழ் ₹2.5 லட்சத்திற்கு கீழ் இருக்க வேண்டும்.",
+      "இந்த ஆண்டு மற்ற வங்கிகளுக்கும் 15G கொடுத்திருந்தால் மொத்த எண்ணிக்கை மற்றும் தொகை குறிப்பிடவும்.",
+      "வருமான விவர அட்டவணையில் கணக்கு எண், வருமான வகை, பிரிவு, தொகை எழுதவும்.",
+      "இடம் மற்றும் தேதியை எழுதவும்.",
+      "கையொப்பம் இடவும்."
+    ],
+    "fields": {
+      "estimated total income": {
+        "explain_en": "This is your total income from ALL sources in the year including salary, bank interest, rent, and any other income. It must be below Rs. 2.5 lakhs to submit Form 15G.",
+        "explain_ta": "இது ஆண்டில் அனைத்து ஆதாரங்களிலிருந்தும் வரும் மொத்த வருமானம் — சம்பளம், வட்டி, வாடகை உட்பட. Form 15G கொடுக்க ₹2.5 லட்சத்திற்கு கீழ் இருக்க வேண்டும்."
+      }
+    }
+  },
+
+  "form_60": {
+    "keywords": [
+      "form 60",
+      "no pan form",
+      "open account without pan",
+      "pan not available form",
+      "PAN இல்லாத படிவம்",
+      "PAN இல்லாமல் கணக்கு"
+    ],
+    "guide_en": [
+      "Write your full name in the declarant details section.",
+      "Write your complete address with PIN code.",
+      "Write the particulars of the transaction (e.g., Opening Savings Bank Account).",
+      "Write the amount of the transaction.",
+      "Mention whether you have been assessed to income tax. If yes, write the ward or circle details.",
+      "If you have applied for PAN but not received, write the acknowledgment number.",
+      "Write the reason why you do not have a PAN card.",
+      "Write the type of address proof document you are submitting.",
+      "Write the document number of the address proof.",
+      "Write the issue date of the document if applicable.",
+      "Write your name in the verification statement.",
+      "Write the day, month, year, place, and sign."
+    ],
+    "guide_ta": [
+      "அறிவிப்பு விவரங்களில் உங்கள் முழு பெயரை எழுதவும்.",
+      "PIN குறியீட்டுடன் முழு முகவரியை எழுதவும்.",
+      "பரிவர்த்தனை விவரங்களை எழுதவும் (எ.கா. சேமிப்பு கணக்கு திறக்க).",
+      "பரிவர்த்தனை தொகையை எழுதவும்.",
+      "வருமான வரி மதிப்பீடு நடந்துள்ளதா என்று குறிப்பிடவும்.",
+      "PAN-க்கு விண்ணப்பித்து பெறவில்லை என்றால் உறுதிப்படுத்தல் எண்ணை எழுதவும்.",
+      "PAN அட்டை இல்லாததற்கான காரணம் எழுதவும்.",
+      "சமர்ப்பிக்கும் முகவரி சான்று ஆவண வகையை எழுதவும்.",
+      "ஆவண எண்ணை எழுதவும்.",
+      "ஆவணம் வழங்கிய தேதியை எழுதவும்.",
+      "சரிபார்ப்பு அறிவிப்பில் உங்கள் பெயரை எழுதவும்.",
+      "நாள், மாதம், ஆண்டு, இடம் எழுதி கையொப்பம் இடவும்."
+    ],
+    "fields": {
+      "reason for no pan": {
+        "explain_en": "Common reasons for not having PAN: income below taxable limit, applied but not received yet, agriculture income only, or you are a minor.",
+        "explain_ta": "PAN இல்லாததற்கான பொதுவான காரணங்கள்: வருமானம் வரி வரம்பிற்கு கீழ், விண்ணப்பித்து பெறவில்லை, விவசாய வருமானம் மட்டும், அல்லது சிறுவர்."
+      }
+    }
+  },
+
+  "deceased_claim": {
+    "keywords": [
+      "deceased account claim",
+      "claim dead person account",
+      "settlement without nomination",
+      "legal heir claim",
+      "death claim form",
+      "இறந்தவர் கணக்கு கோரிக்கை",
+      "சட்டப்பூர்வ வாரிசு கோரிக்கை"
+    ],
+    "guide_en": [
+      "Obtain the death certificate of the deceased account holder first.",
+      "Identify all legal heirs as per applicable succession law (Hindu Succession Act for Hindus etc.).",
+      "Fill Claim Format (Form I): write deceased's name, account details, date of death, and full family tree including parents, spouse, children, and grandchildren.",
+      "All legal heirs who want to claim must be listed as claimants.",
+      "Heirs who do not want their share must sign a Letter of Disclaimer (Form III) on stamp paper.",
+      "Get an affidavit (Form VI) from a neutral person who knows the family — must be notarized.",
+      "If claim amount exceeds Rs. 50,000, arrange one or two sureties. Surety must not be related to deceased and must have net worth double the claim amount.",
+      "Execute Letter of Indemnity (Form II) on stamp paper, signed by all claimants and sureties.",
+      "Collect original passbook, ATM card, unused cheque leaves from the account.",
+      "Submit all forms and documents at the bank branch.",
+      "Bank verifies documents and processes payment via banker's cheque.",
+      "Sign the Receipt Format (Form V) after receiving payment."
+    ],
+    "guide_ta": [
+      "முதலில் இறந்த கணக்கு வைத்திருப்பவரின் இறப்பு சான்றிதழை பெறவும்.",
+      "பொருந்தக்கூடிய வாரிசு சட்டப்படி அனைத்து சட்டப்பூர்வ வாரிசுகளை அடையாளம் காணவும்.",
+      "Claim Format (Form I) நிரப்பவும்: இறந்தவர் பெயர், கணக்கு விவரங்கள், இறப்பு தேதி, முழு குடும்ப விவரம் எழுதவும்.",
+      "கோரிக்கை வைக்க விரும்பும் அனைத்து சட்டப்பூர்வ வாரிசுகளையும் விண்ணப்பதாரர்களாக பட்டியலிடவும்.",
+      "தங்கள் பங்கு வேண்டாம் என்று நினைக்கும் வாரிசுகள் Letter of Disclaimer (Form III) stamp paper-ல் கையொப்பம் இட வேண்டும்.",
+      "குடும்பத்தை அறிந்த நடுநிலை நபரிடமிருந்து நோட்டரி செய்யப்பட்ட Affidavit (Form VI) பெறவும்.",
+      "கோரிக்கை தொகை ₹50,000-க்கு மேல் இருந்தால் ஒன்று அல்லது இரண்டு பிணையாளர்களை ஏற்பாடு செய்யவும்.",
+      "stamp paper-ல் Letter of Indemnity (Form II) தயார் செய்யவும் — அனைத்து விண்ணப்பதாரர்களும் பிணையாளர்களும் கையொப்பம் இட வேண்டும்.",
+      "கணக்கின் அசல் passbook, ATM அட்டை, பயன்படுத்தப்படாத காசோலை இலைகளை சேகரிக்கவும்.",
+      "அனைத்து படிவங்கள் மற்றும் ஆவணங்களை வங்கி கிளையில் சமர்ப்பிக்கவும்.",
+      "வங்கி ஆவணங்களை சரிபார்த்து banker's cheque மூலம் பணம் செலுத்தும்.",
+      "பணம் பெற்ற பிறகு Receipt Format (Form V)-ல் கையொப்பம் இடவும்."
+    ],
+    "fields": {
+      "surety": {
+        "explain_en": "A surety is a person who guarantees that no other claimant will come forward later. The surety must not be a relative of the deceased and must have a net worth at least double the claim amount.",
+        "explain_ta": "பிணையாளர் என்பது பின்னர் வேறு கோரிக்கையாளர் வர மாட்டார் என்று உத்தரவாதம் அளிக்கும் நபர். இவர் இறந்தவரின் உறவினராக இருக்கக் கூடாது மற்றும் கோரிக்கை தொகையின் இரட்டிப்பு சொத்து மதிப்பு இருக்க வேண்டும்."
+      },
+      "letter of indemnity": {
+        "explain_en": "Letter of Indemnity is a legal document signed by all claimants promising to protect the bank from any future claims. It must be signed on stamp paper.",
+        "explain_ta": "Indemnity கடிதம் என்பது அனைத்து விண்ணப்பதாரர்களும் எதிர்காலத்தில் வங்கிக்கு இழப்பு வராது என்று உறுதியளிக்கும் சட்ட ஆவணம். stamp paper-ல் கையொப்பம் இட வேண்டும்."
+      }
+    }
+  }
+}

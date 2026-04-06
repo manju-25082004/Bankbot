@@ -1,0 +1,34 @@
+# NovaMind Banking Assistant - Backend Dependencies
+# All free / open-source
+
+# ─── Web Framework ──────────────────────────────────────────────
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+python-multipart==0.0.9
+
+# ─── Database ───────────────────────────────────────────────────
+sqlalchemy[asyncio]==2.0.35
+asyncpg==0.29.0              # PostgreSQL async driver
+pydantic==2.9.2
+pydantic-settings==2.5.2
+
+# ─── RAG / Embeddings ───────────────────────────────────────────
+sentence-transformers==3.2.1  # Multilingual embeddings
+faiss-cpu==1.8.0              # Vector database (CPU version)
+numpy==1.26.4
+
+# ─── Language Detection ─────────────────────────────────────────
+langdetect==1.0.9
+
+# ─── LLM (Free, open-source) ────────────────────────────────────
+transformers==4.44.2          # HuggingFace transformers
+torch==2.4.1                  # PyTorch (CPU)
+accelerate==0.34.2
+
+# ─── TTS ────────────────────────────────────────────────────────
+gTTS==2.5.3                   # Google Text-to-Speech (free)
+
+# ─── Utilities ──────────────────────────────────────────────────
+python-jose[cryptography]==3.3.0
+httpx==0.27.2
+aiofiles==24.1.0

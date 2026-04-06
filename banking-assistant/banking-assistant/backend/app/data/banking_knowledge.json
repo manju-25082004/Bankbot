@@ -1,0 +1,485 @@
+[
+  {
+    "id": "en_001",
+    "language": "en",
+    "category": "accounts",
+    "question": "How do I open a savings account?",
+    "answer": "To open a savings account, visit your nearest branch with Aadhaar card, PAN card, and a passport photo. You can also open it online via our website or mobile app. Minimum deposit is ₹500 for regular savings accounts."
+  },
+  {
+    "id": "en_002",
+    "language": "en",
+    "category": "loans",
+    "question": "What is the interest rate for home loans?",
+    "answer": "Home loan interest rates start from 8.50% per annum for salaried individuals and 8.75% for self-employed. Rates are linked to the repo rate and may vary based on your credit score and loan amount. Loans up to ₹75 lakhs are available with tenure up to 30 years."
+  },
+  {
+    "id": "en_003",
+    "language": "en",
+    "category": "loans",
+    "question": "What documents are needed for a personal loan?",
+    "answer": "For a personal loan you need: Aadhaar card, PAN card, last 3 months salary slips, last 6 months bank statements, employment proof. Processing fee is 1-2% of the loan amount. Loans from ₹50,000 to ₹25 lakhs are available."
+  },
+  {
+    "id": "en_004",
+    "language": "en",
+    "category": "cards",
+    "question": "How do I block my debit card?",
+    "answer": "To block your debit card immediately: 1) Call 1800-XXX-XXXX (24/7 toll-free), 2) Use our mobile banking app → Cards → Block Card, 3) Send SMS 'BLOCK <last 4 digits>' to 567676, 4) Visit nearest ATM and select 'Block Card' option. A replacement card will be issued within 7 working days."
+  },
+  {
+    "id": "en_005",
+    "language": "en",
+    "category": "cards",
+    "question": "What are the credit card benefits?",
+    "answer": "Our credit cards offer: 2% cashback on groceries, 1% on all other spends, complimentary airport lounge access (2x per quarter on premium cards), zero forex markup on international transactions, EMI conversion for purchases above ₹3000, and reward points redeemable for flights, hotels, and shopping."
+  },
+  {
+    "id": "en_006",
+    "language": "en",
+    "category": "transfers",
+    "question": "What is the UPI transaction limit?",
+    "answer": "UPI daily transaction limit is ₹1,00,000 per day for most users. For first-time users, the limit is ₹5,000 for the first 24 hours, then increases to ₹25,000, and reaches full limit after 7 days. Some banks allow up to ₹5,00,000 for verified users."
+  },
+  {
+    "id": "en_007",
+    "language": "en",
+    "category": "transfers",
+    "question": "How long does NEFT transfer take?",
+    "answer": "NEFT transfers are processed in hourly batches from 8 AM to 7 PM on weekdays and 8 AM to 1 PM on Saturdays. Funds are typically credited within 2 hours. NEFT is free for online transactions. For same-day settlement, use RTGS (minimum ₹2 lakhs) or IMPS (instant, 24/7)."
+  },
+  {
+    "id": "en_008",
+    "language": "en",
+    "category": "deposits",
+    "question": "What are the FD interest rates?",
+    "answer": "Fixed Deposit interest rates range from 3.0% (7-14 days) to 7.25% (1-3 years) for regular customers. Senior citizens get an additional 0.50% on all tenures. Tax Saver FD (5 years) offers 7.0% with tax deduction under Section 80C up to ₹1.5 lakhs."
+  },
+  {
+    "id": "en_009",
+    "language": "en",
+    "category": "mobile_banking",
+    "question": "How to reset mobile banking PIN?",
+    "answer": "To reset your mobile banking PIN: 1) Open the banking app, 2) Click 'Forgot PIN' on login screen, 3) Enter your registered mobile number, 4) You'll receive OTP on your registered number, 5) Enter OTP and set your new 6-digit PIN. If you're locked out, call customer care at 1800-XXX-XXXX."
+  },
+  {
+    "id": "en_010",
+    "language": "en",
+    "category": "insurance",
+    "question": "Do you offer bank insurance products?",
+    "answer": "Yes, we offer: Life Insurance (term plans from ₹499/month for ₹1 crore cover), Health Insurance (from ₹3,000/year for ₹5 lakh cover), Vehicle Insurance, Home Loan Insurance, and Credit Shield Insurance. All can be purchased through net banking or mobile app."
+  },
+  {
+    "id": "en_011",
+    "language": "en",
+    "category": "accounts",
+    "question": "What is the minimum balance for savings account?",
+    "answer": "Minimum balance requirements: Urban branches - ₹1,000/month, Semi-urban - ₹500/month, Rural branches - ₹250/month. Zero balance accounts available for Jan Dhan Yojana account holders, students below 18 years, and senior citizens above 60 years."
+  },
+  {
+    "id": "en_012",
+    "language": "en",
+    "category": "kyc",
+    "question": "How to update KYC details?",
+    "answer": "Update KYC by: 1) Visiting branch with original Aadhaar and PAN, 2) Using Video KYC on mobile app (instant), 3) Uploading documents on net banking portal. KYC is mandatory every 2 years for high-risk customers, 8 years for medium-risk. Non-updated KYC may restrict transactions."
+  },
+  {
+    "id": "ta_001",
+    "language": "ta",
+    "category": "accounts",
+    "question": "சேமிப்பு கணக்கு எப்படி திறக்கலாம்?",
+    "answer": "சேமிப்பு கணக்கு திறக்க, உங்கள் அருகிலுள்ள கிளைக்கு ஆதார் அட்டை, பான் அட்டை மற்றும் பாஸ்போர்ட் புகைப்படத்துடன் வாருங்கள். எங்கள் வலைதளம் அல்லது மொபைல் ஆப் மூலமும் ஆன்லைனில் திறக்கலாம். குறைந்தபட்ச வைப்பு ₹500 ஆகும்."
+  },
+  {
+    "id": "ta_002",
+    "language": "ta",
+    "category": "loans",
+    "question": "வீட்டுக் கடனுக்கான வட்டி விகிதம் என்ன?",
+    "answer": "வீட்டுக் கடன் வட்டி விகிதம் சம்பளதாரர்களுக்கு 8.50% மற்றும் சுயதொழில் செய்பவர்களுக்கு 8.75% தொடங்கி கிடைக்கும். உங்கள் கடன் மதிப்பெண் மற்றும் கடன் தொகையின் அடிப்படையில் விகிதம் மாறலாம். ₹75 லட்சம் வரை 30 ஆண்டு காலத்திற்கு கடன் கிடைக்கும்."
+  },
+  {
+    "id": "ta_003",
+    "language": "ta",
+    "category": "cards",
+    "question": "டெபிட் கார்டை எப்படி தடுக்கலாம்?",
+    "answer": "டெபிட் கார்டை உடனடியாக தடுக்க: 1) 1800-XXX-XXXX (24/7 இலவச எண்) அழைக்கவும், 2) மொபைல் பேங்கிங் ஆப் → கார்டுகள் → கார்டை தடு என்று செல்லவும், 3) 567676 என்ற எண்ணுக்கு 'BLOCK <கடைசி 4 இலக்கங்கள்>' என்று SMS அனுப்பவும். புதிய கார்டு 7 வேலை நாட்களில் வரும்."
+  },
+  {
+    "id": "ta_004",
+    "language": "ta",
+    "category": "transfers",
+    "question": "UPI பரிவர்த்தனை வரம்பு என்ன?",
+    "answer": "UPI தினசரி பரிவர்த்தனை வரம்பு ₹1,00,000 ஆகும். புதிய பயனர்களுக்கு முதல் 24 மணி நேரத்தில் ₹5,000, பிறகு ₹25,000, 7 நாட்களுக்கு பிறகு முழு வரம்பு கிடைக்கும். சரிபார்க்கப்பட்ட பயனர்களுக்கு சில வங்கிகள் ₹5,00,000 வரை அனுமதிக்கின்றன."
+  },
+  {
+    "id": "ta_005",
+    "language": "ta",
+    "category": "deposits",
+    "question": "நிலையான வைப்பு வட்டி விகிதம் என்ன?",
+    "answer": "நிலையான வைப்பு (FD) வட்டி விகிதம் 3.0% (7-14 நாட்கள்) முதல் 7.25% (1-3 ஆண்டுகள்) வரை உள்ளது. மூத்த குடிமக்களுக்கு அனைத்து காலங்களிலும் கூடுதலாக 0.50% கிடைக்கும். வரி சேமிப்பு FD (5 ஆண்டுகள்) 80C பிரிவின் கீழ் ₹1.5 லட்சம் வரை வரி விலக்கு அளிக்கிறது."
+  },
+  {
+    "id": "ta_006",
+    "language": "ta",
+    "category": "mobile_banking",
+    "question": "மொபைல் பேங்கிங் PIN எப்படி மாற்றுவது?",
+    "answer": "மொபைல் பேங்கிங் PIN மாற்ற: 1) பேங்கிங் ஆப்பை திறக்கவும், 2) உள்நுழைவு திரையில் 'PIN மறந்துவிட்டது' என்பதை கிளிக் செய்யவும், 3) பதிவு செய்யப்பட்ட மொபைல் எண்ணை உள்ளிடவும், 4) OTP பெற்று உள்ளிடவும், 5) புதிய 6 இலக்க PIN அமைக்கவும். சிக்கல் இருந்தால் 1800-XXX-XXXX அழைக்கவும்."
+  },
+  {
+    "id": "ta_007",
+    "language": "ta",
+    "category": "accounts",
+    "question": "கணக்கில் குறைந்தபட்ச இருப்பு என்ன?",
+    "answer": "குறைந்தபட்ச இருப்பு: நகர்ப்புற கிளைகள் - மாதம் ₹1,000, அரை நகர்ப்புற - ₹500, கிராமப்புற - ₹250. ஜன் தன் யோஜனா, 18 வயதிற்கு கீழ் உள்ள மாணவர்கள், 60 வயதிற்கு மேல் உள்ள மூத்த குடிமக்களுக்கு ஜீரோ பேலன்ஸ் கணக்கு கிடைக்கும்."
+  },
+  {
+    "id": "ta_008",
+    "language": "ta",
+    "category": "loans",
+    "question": "தனிநபர் கடனுக்கு என்ன ஆவணங்கள் தேவை?",
+    "answer": "தனிநபர் கடனுக்கு: ஆதார் அட்டை, பான் அட்டை, கடந்த 3 மாதங்களின் சம்பள சீட்டுகள், கடந்த 6 மாதங்களின் வங்கி கணக்கு அறிக்கைகள், வேலை சான்று தேவை. செயலாக்க கட்டணம் கடன் தொகையில் 1-2%. ₹50,000 முதல் ₹25 லட்சம் வரை கடன் கிடைக்கும்."
+  },
+  {
+    "id": "ta_009",
+    "language": "ta",
+    "category": "kyc",
+    "question": "KYC விவரங்களை எப்படி புதுப்பிப்பது?",
+    "answer": "KYC புதுப்பிக்க: 1) கிளைக்கு அசல் ஆதார் மற்றும் பான் அட்டையுடன் வாருங்கள், 2) மொபைல் ஆப்பில் வீடியோ KYC பயன்படுத்துங்கள் (உடனடி), 3) நெட் பேங்கிங் போர்டலில் ஆவணங்களை பதிவேற்றுங்கள். KYC புதுப்பிக்கப்படாவிட்டால் பரிவர்த்தனைகள் கட்டுப்படுத்தப்படலாம்."
+  },
+  {
+    "id": "ta_010",
+    "language": "ta",
+    "category": "insurance",
+    "question": "வங்கி காப்பீட்டு திட்டங்கள் என்னென்ன?",
+    "answer": "எங்கள் காப்பீட்டு திட்டங்கள்: ஆயுள் காப்பீடு (₹1 கோடி கவரேஜுக்கு ₹499/மாதம் முதல்), உடல் நலக் காப்பீடு (₹5 லட்சம் கவரேஜுக்கு ₹3,000/வருடம் முதல்), வாகன காப்பீடு, வீட்டுக் கடன் காப்பீடு மற்றும் கடன் பாதுகாப்பு காப்பீடு. நெட் பேங்கிங் அல்லது மொபைல் ஆப் மூலம் வாங்கலாம்."
+  },
+  {
+    "id": "en_013",
+    "language": "en",
+    "category": "loans",
+    "question": "What is the education loan interest rate?",
+    "answer": "Education loan interest rates start from 8.15% per annum. Loans up to ₹7.5 lakhs without collateral, above that requires collateral. Moratorium period covers course duration + 1 year. Repayment tenure up to 15 years. Tax benefit under Section 80E on interest paid."
+  },
+  {
+    "id": "en_014",
+    "language": "en",
+    "category": "accounts",
+    "question": "What are the charges for ATM withdrawals?",
+    "answer": "First 5 transactions per month at any ATM are free. After that: ₹21 per financial transaction at other bank ATMs, ₹8.50 per non-financial transaction. At own bank ATMs, unlimited free transactions. International ATM withdrawals: ₹150 + 3.5% currency conversion fee."
+  },
+  {
+    "id": "ta_011",
+    "language": "ta",
+    "category": "accounts",
+    "question": "ATM பணம் எடுக்க கட்டணம் உண்டா?",
+    "answer": "மாதந்தோறும் முதல் 5 பரிவர்த்தனைகள் எந்த ATM-லும் இலவசம். அதற்குப் பிறகு: மற்ற வங்கி ATM-ல் நிதி பரிவர்த்தனைக்கு ₹21, நிதியல்லாத பரிவர்த்தனைக்கு ₹8.50. சொந்த வங்கி ATM-ல் எல்லா பரிவர்த்தனைகளும் இலவசம். சர்வதேச ATM: ₹150 + 3.5% நாணய மாற்று கட்டணம்."
+  },
+  {
+    "id": "en_015",
+    "language": "en",
+    "category": "security",
+    "question": "I received a suspicious call asking for OTP. What should I do?",
+    "answer": "NEVER share your OTP, PIN, CVV, or password with anyone — even bank officials never ask for these. If you received such a call: 1) Hang up immediately, 2) Do not call back on the number they gave, 3) Report to cybercrime helpline 1930, 4) Call our official number 1800-XXX-XXXX to report, 5) Check your account for unauthorized transactions."
+  },
+  {
+    "id": "ta_012",
+    "language": "ta",
+    "category": "security",
+    "question": "OTP கேட்டு சந்தேகமான அழைப்பு வந்தால் என்ன செய்வது?",
+    "answer": "உங்கள் OTP, PIN, CVV அல்லது கடவுச்சொல்லை யாரிடமும் பகிர வேண்டாம் — வங்கி அதிகாரிகளும் இவற்றை கேட்க மாட்டார்கள். இப்படி அழைப்பு வந்தால்: 1) உடனே தொடர்பை துண்டிக்கவும், 2) அவர்கள் கொடுத்த எண்ணுக்கு திரும்ப அழைக்காதீர்கள், 3) சைபர் குற்றம் helpline 1930-ஐ அழைக்கவும், 4) உங்கள் கணக்கை சரிபார்க்கவும்."
+  },
+  {
+    "id": "en_016",
+    "language": "en",
+    "category": "internet_banking",
+    "question": "How do I register for internet banking?",
+    "answer": "To register for SBI internet banking (OnlineSBI), visit your branch and submit the Internet Banking Registration Form with your account number, registered mobile number, email ID, and date of birth. Credentials are activated within 24-48 hours after verification. You can also register online at onlinesbi.sbi if your mobile number is registered."
+  },
+  {
+    "id": "en_017",
+    "language": "en",
+    "category": "internet_banking",
+    "question": "I forgot my OnlineSBI password. How do I get a new one?",
+    "answer": "To reset your OnlineSBI password: 1) Go to onlinesbi.sbi and click 'Forgot Password', 2) Enter your username and get a reference number, 3) Submit the Duplicate Password Request Form at your branch with the reference number, your account number, date of birth, and registered email. New password is sent to your email within 24-48 hours."
+  },
+  {
+    "id": "en_018",
+    "language": "en",
+    "category": "internet_banking",
+    "question": "How do I reset my OnlineSBI profile password?",
+    "answer": "Profile password is different from sign-on password and is used for high-value transactions. To reset it: 1) Go to OnlineSBI and initiate a reset profile password request to get a reference number, 2) Submit the Reset Profile Password form at your branch with the reference number, account number, registered email, and address. Reset is done within 24-48 hours."
+  },
+  {
+    "id": "en_019",
+    "language": "en",
+    "category": "internet_banking",
+    "question": "My OnlineSBI username is deactivated. How do I reactivate it?",
+    "answer": "To reactivate a deactivated OnlineSBI username: Submit the Username Reactivation Form at the branch where you maintain your internet banking account. You need your username (case-sensitive), account number, full name, and email address. Reactivation is done within 24-48 hours after verification."
+  },
+  {
+    "id": "en_020",
+    "language": "en",
+    "category": "internet_banking",
+    "question": "How do I link my PPF or loan account to OnlineSBI?",
+    "answer": "To link your PPF or loan account to internet banking, submit Annexure-I (Linking of Account to Username form) at your branch. You need your username, primary account number, and details of the PPF or loan account to be linked. Note: Joint accounts can only be linked if mode of operation is 'Either or Survivor' or 'Anyone or Survivor'."
+  },
+  {
+    "id": "ta_021",
+    "language": "ta",
+    "category": "internet_banking",
+    "question": "இணைய வங்கியில் பதிவு செய்வது எப்படி?",
+    "answer": "OnlineSBI-ல் பதிவு செய்ய, கிளைக்கு வந்து Internet Banking Registration Form கொடுங்கள். உங்கள் கணக்கு எண், பதிவு செய்யப்பட்ட மொபைல் எண், மின்னஞ்சல் மற்றும் பிறந்த தேதி தேவை. 24-48 மணி நேரத்தில் செயல்படுத்தப்படும்."
+  },
+  {
+    "id": "ta_022",
+    "language": "ta",
+    "category": "internet_banking",
+    "question": "OnlineSBI கடவுச்சொல் மறந்துவிட்டால் என்ன செய்வது?",
+    "answer": "OnlineSBI கடவுச்சொல் மறந்தால்: 1) onlinesbi.sbi-ல் 'Forgot Password' கிளிக் செய்யவும், 2) reference number பெறவும், 3) அந்த reference number, கணக்கு எண், பிறந்த தேதி மற்றும் மின்னஞ்சலுடன் கிளையில் Duplicate Password Request Form கொடுங்கள். 24-48 மணி நேரத்தில் புதிய கடவுச்சொல் மின்னஞ்சலில் வரும்."
+  },
+  {
+    "id": "en_023",
+    "language": "en",
+    "category": "nomination",
+    "question": "How do I add a nominee to my bank account?",
+    "answer": "To add a nominee to your bank deposit account, submit Form DA-1 (Nomination Form) at your branch under Section 45ZA of the Banking Regulation Act. Provide nominee's full name, address, relationship, date of birth (if minor), and share percentage. If nominee is a minor, appoint a guardian. Two witnesses are required if you use thumb impression."
+  },
+  {
+    "id": "en_024",
+    "language": "en",
+    "category": "nomination",
+    "question": "How do I cancel my bank account nomination?",
+    "answer": "To cancel an existing nomination, submit Form DA-2 at your branch. Provide your name, address, the cancelled nominee's details, and the account number. For joint accounts, all holders must sign. After cancellation the account will have no nominee — you can make a fresh nomination using Form DA-1."
+  },
+  {
+    "id": "en_025",
+    "language": "en",
+    "category": "nomination",
+    "question": "How do I change my bank account nominee?",
+    "answer": "To change your nominee, submit Form DA-3 (Variation of Nomination) at your branch. This is a single-step process that cancels the old nominee and adds the new one simultaneously. Provide old nominee details and new nominee's full name, address, relationship, age, and date of birth if minor. This is better than cancelling and re-nominating separately."
+  },
+  {
+    "id": "ta_026",
+    "language": "ta",
+    "category": "nomination",
+    "question": "வங்கி கணக்கில் நியமன நபரை எப்படி சேர்ப்பது?",
+    "answer": "வங்கி கணக்கில் நியமன நபரை சேர்க்க, கிளையில் Form DA-1 கொடுங்கள். நியமன நபரின் முழு பெயர், முகவரி, உறவு, பகிர்வு சதவீதம் தேவை. நியமன நபர் சிறுவராக இருந்தால் பாதுகாவலரை நியமிக்க வேண்டும். கட்டை விரல் ரேகை பயன்படுத்தினால் இரண்டு சாட்சிகள் தேவை."
+  },
+  {
+    "id": "ta_027",
+    "language": "ta",
+    "category": "nomination",
+    "question": "நியமன நபரை மாற்றுவது எப்படி?",
+    "answer": "நியமன நபரை மாற்ற Form DA-3 கிளையில் சமர்ப்பிக்கவும். இது பழைய நியமனத்தை ரத்து செய்து புதியதை ஒரே நேரத்தில் சேர்க்கும். புதிய நியமன நபரின் பெயர், முகவரி, உறவு, வயது தேவை."
+  },
+  {
+    "id": "en_028",
+    "language": "en",
+    "category": "ppf",
+    "question": "How do I open a PPF account?",
+    "answer": "To open a PPF account, visit any SBI branch or post office and submit Form-1 with PAN card, Aadhaar card, address proof, photograph, and initial deposit (minimum ₹500). Only one PPF account is allowed per person. NRIs, HUFs, and companies cannot open PPF accounts. PPF offers EEE tax benefits — deposits under Section 80C, tax-free interest, and tax-free maturity."
+  },
+  {
+    "id": "en_029",
+    "language": "en",
+    "category": "ppf",
+    "question": "How much can I deposit in PPF per year?",
+    "answer": "PPF allows a minimum deposit of ₹500 and a maximum of ₹1,50,000 per financial year. Deposits can be made in a lump sum or up to 12 installments. To maximize interest, deposit before the 5th of April each year. If you miss the minimum deposit, the account becomes dormant and a ₹50 penalty per year applies to reactivate."
+  },
+  {
+    "id": "en_030",
+    "language": "en",
+    "category": "ppf",
+    "question": "Can I take a loan against my PPF account?",
+    "answer": "Yes, you can take a loan against PPF from the 3rd to 6th financial year of the account. Maximum loan: 25% of the balance at the end of 2 years preceding the current year. Interest rate is PPF rate + 2%. The loan must be repaid within 36 months. Only one loan at a time is allowed."
+  },
+  {
+    "id": "en_031",
+    "language": "en",
+    "category": "ppf",
+    "question": "When can I withdraw money from PPF?",
+    "answer": "PPF partial withdrawals are allowed from the 7th financial year onwards, once per year. Maximum withdrawal: 50% of the balance at the end of the 4th year preceding the current year or the preceding year, whichever is lower. No outstanding loan should be pending at time of withdrawal."
+  },
+  {
+    "id": "en_032",
+    "language": "en",
+    "category": "ppf",
+    "question": "How do I close my PPF account at maturity?",
+    "answer": "PPF matures after 15 years from the end of the financial year of opening. Submit Form-3 at your branch with original passbook. Specify your preferred payment mode. The entire maturity amount (principal + interest) is 100% tax-free. Alternatively, you can extend for 5-year blocks using Form-4."
+  },
+  {
+    "id": "en_033",
+    "language": "en",
+    "category": "scss",
+    "question": "Who is eligible for Senior Citizens Savings Scheme?",
+    "answer": "SCSS is available to: Indian citizens aged 60 and above, retired persons aged 55-60 who took VRS/superannuation (must apply within 1 month of receiving retirement benefits), and defence retirees aged 50 and above. NRIs and HUFs cannot open SCSS accounts."
+  },
+  {
+    "id": "en_034",
+    "language": "en",
+    "category": "scss",
+    "question": "What is the maximum deposit in SCSS?",
+    "answer": "The maximum deposit in SCSS is ₹30,00,000 (₹30 lakhs) per individual across all SCSS accounts combined. Minimum deposit is ₹1,000 in multiples of ₹1,000. Deposits can be made via cash (up to ₹49,999), cheque, or demand draft."
+  },
+  {
+    "id": "en_035",
+    "language": "en",
+    "category": "scss",
+    "question": "How does SCSS interest get paid?",
+    "answer": "SCSS interest is paid quarterly on 1st April, 1st July, 1st October, and 1st January, credited to your linked savings account. The interest rate is fixed for the full 5-year tenure at the rate prevailing on the date of deposit. Interest is taxable — submit Form 15H at the start of each year to avoid TDS if your total income is below the taxable limit."
+  },
+  {
+    "id": "en_036",
+    "language": "en",
+    "category": "scss",
+    "question": "Can SCSS be extended after 5 years?",
+    "answer": "Yes, SCSS can be extended once for 3 additional years after maturity by submitting Form-4 within 1 year of maturity. During extension, no new deposits are allowed, but premature closure is permitted anytime without penalty. The interest rate during extension is the rate prevailing on the extension date."
+  },
+  {
+    "id": "ta_037",
+    "language": "ta",
+    "category": "scss",
+    "question": "மூத்த குடிமக்கள் சேமிப்பு திட்டத்தில் யார் சேரலாம்?",
+    "answer": "60 வயது மற்றும் அதற்கு மேற்பட்ட இந்திய குடிமக்கள் SCSS-ல் சேரலாம். VRS எடுத்த 55-60 வயதினர் ஒய்வூதியம் பெற்ற ஒரு மாதத்திற்குள் விண்ணப்பிக்கலாம். 50 வயதிற்கு மேற்பட்ட பாதுகாப்புத்துறை ஓய்வு பெற்றவர்களும் தகுதியானவர்கள். NRI-களுக்கு தகுதி இல்லை."
+  },
+  {
+    "id": "en_038",
+    "language": "en",
+    "category": "ssa",
+    "question": "What is Sukanya Samriddhi Account?",
+    "answer": "Sukanya Samriddhi Account (SSA) is a government savings scheme exclusively for girl children below 10 years of age, opened by their parent or guardian. It offers the highest interest among small savings schemes (currently ~8.2%), EEE tax status, and a 21-year tenure. Maximum 2 SSA accounts per family, one per girl child."
+  },
+  {
+    "id": "en_039",
+    "language": "en",
+    "category": "ssa",
+    "question": "What are the deposit limits for Sukanya Samriddhi?",
+    "answer": "Minimum deposit in SSA is ₹250 per financial year. Maximum is ₹1,50,000 per year. If minimum is not deposited, the account becomes inactive and requires a ₹50 penalty per year to reactivate. Deposits are accepted for the first 15 years only; the account earns interest for all 21 years."
+  },
+  {
+    "id": "en_040",
+    "language": "en",
+    "category": "ssa",
+    "question": "Can I withdraw from Sukanya Samriddhi for my daughter's education?",
+    "answer": "Yes, partial withdrawal up to 50% of the balance at the end of the previous financial year is allowed after the girl turns 18, for higher education purposes. This is done using Form-3. Withdrawal is tax-free. Only one withdrawal per financial year is permitted."
+  },
+  {
+    "id": "ta_041",
+    "language": "ta",
+    "category": "ssa",
+    "question": "சுகன்யா சம்ருத்தி கணக்கு என்றால் என்ன?",
+    "answer": "சுகன்யா சம்ருத்தி கணக்கு என்பது 10 வயதிற்கு கீழ் உள்ள பெண் குழந்தைகளுக்கு மட்டும் உரிய அரசு சேமிப்புத் திட்டம். தாய்/தந்தை/பாதுகாவலர் திறக்கலாம். தற்போதைய வட்டி விகிதம் ~8.2%. குறைந்தபட்ச வைப்பு ₹250/ஆண்டு, அதிகபட்சம் ₹1,50,000/ஆண்டு. 21 ஆண்டுகள் கழித்து கணக்கு முதிர்வடையும்."
+  },
+  {
+    "id": "en_042",
+    "language": "en",
+    "category": "pension",
+    "question": "What is the National Pension System (NPS)?",
+    "answer": "NPS is a voluntary government retirement savings scheme open to Indian citizens aged 18-70 years. It allocates contributions across equity (E), corporate bonds (C), and government securities (G). Tax benefits: deductions under Section 80C and 80CCD. PRAN (Permanent Retirement Account Number) is a unique 12-digit number assigned to each subscriber. At least 40% of corpus must be used to buy annuity on retirement."
+  },
+  {
+    "id": "en_043",
+    "language": "en",
+    "category": "pension",
+    "question": "How do I open an NPS account?",
+    "answer": "To open an NPS account, visit your SBI branch and submit the NPS Subscriber Registration Form (CSRF-1) with PAN, Aadhaar, address proof, photograph, and bank details. You can also register online through eNPS portal. Choose your Pension Fund Manager and investment option (Auto Choice or Active Choice). PRAN is allotted after verification."
+  },
+  {
+    "id": "en_044",
+    "language": "en",
+    "category": "tax",
+    "question": "What is Form 15G and when should I submit it?",
+    "answer": "Form 15G is a declaration to avoid TDS on interest income for individuals below 60 years whose total income is below the taxable limit (₹2.5 lakhs). Submit it at the beginning of each financial year to your bank before interest is credited. PAN is mandatory. If you submit 15G to multiple banks, mention total number and aggregate amount on each form."
+  },
+  {
+    "id": "en_045",
+    "language": "en",
+    "category": "tax",
+    "question": "What is Form 15H?",
+    "answer": "Form 15H is similar to Form 15G but for senior citizens aged 60 years and above. It prevents TDS deduction on interest income when their total income is below the taxable limit. Submit at the start of every financial year to your bank. PAN is mandatory and the form is invalid without it."
+  },
+  {
+    "id": "ta_046",
+    "language": "ta",
+    "category": "tax",
+    "question": "Form 15G என்றால் என்ன?",
+    "answer": "Form 15G என்பது 60 வயதிற்கு கீழ் உள்ளவர்கள் வட்டி வருமானத்தில் TDS பிடிக்கப்படாமல் இருக்க சமர்ப்பிக்கும் அறிவிப்பு. மொத்த வருமானம் ₹2.5 லட்சத்திற்கு கீழ் இருக்க வேண்டும். ஒவ்வொரு நிதியாண்டின் தொடக்கத்திலும் வட்டி வரவு வைக்கப்படுவதற்கு முன்பாக வங்கியில் கொடுக்க வேண்டும். PAN அவசியம்."
+  },
+  {
+    "id": "en_047",
+    "language": "en",
+    "category": "kyc",
+    "question": "What is Form 60 and when do I need it?",
+    "answer": "Form 60 is a declaration for persons who do not have a PAN card and want to conduct specified financial transactions like opening a bank account, making deposits above ₹50,000, or purchasing property above ₹10 lakhs. You must provide your name, address, transaction details, reason for not having PAN, and submit valid address proof. Form 60 is a temporary solution — apply for PAN as soon as possible."
+  },
+  {
+    "id": "ta_048",
+    "language": "ta",
+    "category": "kyc",
+    "question": "PAN அட்டை இல்லாமல் வங்கி கணக்கு திறக்க முடியுமா?",
+    "answer": "PAN அட்டை இல்லாதவர்கள் Form 60 சமர்ப்பிப்பதன் மூலம் வங்கி கணக்கு திறக்கலாம். முழு பெயர், முகவரி, பரிவர்த்தனை விவரம், PAN இல்லாததற்கான காரணம் மற்றும் முகவரி சான்று தேவை. இது தற்காலிக தீர்வு — விரைவில் PAN-க்கு விண்ணப்பிக்கவும்."
+  },
+  {
+    "id": "en_049",
+    "language": "en",
+    "category": "kyc",
+    "question": "What is the FATCA/CRS form and who needs to fill it?",
+    "answer": "FATCA (Foreign Account Tax Compliance Act) and CRS (Common Reporting Standard) self-certification is mandatory for all bank account holders in India. It declares your tax residency status. If you are a tax resident only in India, simply declare that. If you are tax resident in another country (e.g., USA, UK), you must provide your foreign Tax Identification Number (TIN) and documentary evidence. The bank shares your financial details with the relevant foreign tax authority automatically each year."
+  },
+  {
+    "id": "en_050",
+    "language": "en",
+    "category": "kyc",
+    "question": "I was born in USA but live in India. What do I declare in the FATCA form?",
+    "answer": "If you were born in the USA or held US citizenship, you must fill Annexure I of the FATCA form even if you now live in India. You need to provide a Certificate of Loss of Nationality (CLN) from the US State Department to prove you have renounced US citizenship. Without CLN, the bank must report your account to the IRS (US tax authority). Consult a tax advisor if you are unsure about your US tax obligations."
+  },
+  {
+    "id": "en_051",
+    "language": "en",
+    "category": "deceased_claim",
+    "question": "How can family members claim a deceased person's bank account without nomination?",
+    "answer": "If an account holder dies without nomination, legal heirs can claim the balance under the bank's discretionary powers without going to court. They must submit: death certificate, identity and address proof of all heirs, family heirship certificate, a notarized affidavit, Letter of Indemnity (on stamp paper), and Letters of Disclaimer from heirs who don't want their share. Surety is required if the claim amount exceeds ₹50,000."
+  },
+  {
+    "id": "en_052",
+    "language": "en",
+    "category": "deceased_claim",
+    "question": "What is a Letter of Indemnity for deceased claim?",
+    "answer": "A Letter of Indemnity is a legal document executed on stamp paper by all claimants, promising to indemnify the bank against any future claims arising from paying the deceased's balance to them. It protects the bank if any unknown heirs come forward later. It must be signed by all claimants and the sureties (if amount exceeds ₹50,000)."
+  },
+  {
+    "id": "en_053",
+    "language": "en",
+    "category": "accounts",
+    "question": "What is a CIF number in SBI?",
+    "answer": "CIF stands for Customer Information File. It is a unique identification number assigned by SBI to each customer. All your accounts (savings, loans, FDs, etc.) are linked to your single CIF. You can find your CIF number on your passbook, account statement, welcome kit, or by checking your internet banking profile."
+  },
+  {
+    "id": "en_054",
+    "language": "en",
+    "category": "accounts",
+    "question": "What is a BSBDA account?",
+    "answer": "BSBDA (Basic Savings Bank Deposit Account) is a zero-balance account with basic banking facilities offered by SBI. It requires no minimum balance and provides limited transactions per month. Students, low-income individuals, and Jan Dhan Yojana beneficiaries commonly use this account type. You cannot have another BSBDA at any other SBI branch."
+  },
+  {
+    "id": "en_055",
+    "language": "en",
+    "category": "accounts",
+    "question": "What documents are required to open a savings account?",
+    "answer": "To open a savings account you need: any one Officially Valid Document (OVD) for identity proof such as Aadhaar, Passport, Voter ID, or Driving License, address proof (if not on OVD), PAN card (or Form 60 if PAN not available), a recent passport-size photograph, and initial deposit. Mobile number and email ID are mandatory."
+  },
+  {
+  "id": "ta_056",
+  "language": "ta",
+  "category": "accounts",
+  "question": "வாரிசுதாரர் என்றால் என்ன?",
+  "answer": "வாரிசுதாரர் என்பது கணக்கு வைத்திருப்பவர் இறந்தால் கணக்கின் பணத்தை பெறும் நியமிக்கப்பட்ட நபர். வங்கி கணக்கு திறக்கும்போது அல்லது பின்னர் Form DA-1 மூலம் வாரிசுதாரரை நியமிக்கலாம். வாரிசுதாரர் இல்லாமல் இறந்தால் சட்டப்பூர்வ வாரிசுகள் நீதிமன்ற ஆவணங்கள் மூலம் கோரிக்கை வைக்க வேண்டும்."
+},
+{
+  "id": "ta_057",
+  "language": "ta",
+  "category": "deceased_claim",
+  "question": "சட்டப்பூர்வ வாரிசு என்றால் என்ன?",
+  "answer": "சட்டப்பூர்வ வாரிசு என்பது இறந்தவரின் சொத்தை பெற உரிமையுள்ள குடும்ப உறுப்பினர். இந்து வாரிசு சட்டப்படி மனைவி, பிள்ளைகள், பெற்றோர் முதல் வாரிசுகள். நியமன நபர் இல்லாத கணக்கில் சட்டப்பூர்வ வாரிசுகள் இறப்பு சான்றிதழ், குடும்ப உறுப்பினர் சான்றிதழ், indemnity கடிதம் ஆகியவற்றுடன் கோரிக்கை வைக்கலாம்."
+}
+]
